@@ -1,0 +1,31 @@
+# Build outputs
+build/
+build-*/
+out/
+cmake-build-*/
+Testing/
+
+# Runtime exports and local captures
+exports/
+*.mp4
+!docs/**/*.mp4
+
+# IDE & editor state
+.vs/
+.idea/
+.cache/
+*.user
+*.suo
+*.sln.docstates
+.vscode/*.log
+.vscode/ipch/
+imgui.ini
+
+# OS & temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.log
+__pycache__/
+*.pyc

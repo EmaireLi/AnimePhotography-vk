@@ -1,0 +1,125 @@
+{
+  "format": "anime-photography-shot",
+  "version": 1,
+  "camera": {
+    "position": [
+      0.12,
+      1.36,
+      3.25
+    ],
+    "target": [
+      0,
+      1.02,
+      0
+    ],
+    "focal_length_mm": 43,
+    "aperture_f_number": 1.4,
+    "focus_distance_m": 3.28,
+    "focus_locked": true
+  },
+  "character": {
+    "pose_index": 4,
+    "expression_index": 5,
+    "expression_weight": 0.72,
+    "look_at_camera": true,
+    "look_at_weight": 0.82,
+    "expression_weights": [
+      0.19,
+      0,
+      0,
+      0.32,
+      0,
+      0,
+      0,
+      0.05,
+      0,
+      0,
+      0,
+      0
+    ],
+    "wind_strength": 1.15,
+    "wind_phase_seconds": 1.6,
+    "wind_turbulence": 0.58
+  },
+  "lights": [
+    {
+      "position": [
+        -1.9,
+        3.4,
+        2.4
+      ],
+      "color": [
+        1,
+        0.93,
+        0.81
+      ],
+      "intensity": 6.5
+    },
+    {
+      "position": [
+        2.2,
+        1.6,
+        1.8
+      ],
+      "color": [
+        0.75,
+        0.87,
+        1
+      ],
+      "intensity": 2.6
+    },
+    {
+      "position": [
+        1.2,
+        2.8,
+        -2
+      ],
+      "color": [
+        1,
+        0.81,
+        0.88
+      ],
+      "intensity": 4.5
+    }
+  ],
+  "post_process": {
+    "depth_of_field_enabled": true,
+    "bloom_enabled": true,
+    "bloom_threshold": 0.72,
+    "bloom_intensity": 0.18,
+    "vignette_intensity": 0.12,
+    "lut_name": "01_fuji_daylight_fresh.cube",
+    "lut_intensity": 0.64,
+    "bokeh_shape": 0
+  },
+  "color_grade": {
+    "saturation": 0.94,
+    "exposure_ev": 0.03
+  },
+  "output": {
+    "width": 1440,
+    "height": 1800
+  },
+  "backdrop": {
+    "color": [
+      0.3,
+      0.41,
+      0.41
+    ],
+    "pedestal_color": [
+      0.7,
+      0.67,
+      0.6
+    ],
+    "gradation": 1.8,
+    "background_mode": 2,
+    "hdri_file": "03_softbox_gallery.hdr",
+    "hdri_rotation_degrees": 21,
+    "hdri_exposure_ev": -0.4,
+    "ibl_intensity": 0.64,
+    "ground_mode": 2,
+    "practicals_enabled": false,
+    "splat_file": "01_sakura_shrine_path.ply",
+    "splat_depth_occlusion": true
+  }
+}

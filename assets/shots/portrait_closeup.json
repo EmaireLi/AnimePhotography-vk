@@ -1,0 +1,82 @@
+{
+  "format": "anime-photography-shot",
+  "version": 1,
+  "camera": {
+    "position": [
+      0.13,
+      1.62,
+      1.58
+    ],
+    "target": [
+      0,
+      1.55,
+      0
+    ],
+    "focal_length_mm": 85,
+    "aperture_f_number": 1.4,
+    "focus_distance_m": 1.49,
+    "focus_locked": true
+  },
+  "character": {
+    "pose_index": 0,
+    "expression_index": 4,
+    "expression_weight": 0.72,
+    "look_at_camera": true,
+    "look_at_weight": 0.82
+  },
+  "lights": [
+    {
+      "position": [
+        -1.1,
+        2.6,
+        2.2
+      ],
+      "color": [
+        1,
+        0.85,
+        0.77
+      ],
+      "intensity": 6
+    },
+    {
+      "position": [
+        1.8,
+        1.8,
+        1.5
+      ],
+      "color": [
+        0.76,
+        0.86,
+        1
+      ],
+      "intensity": 2.7
+    },
+    {
+      "position": [
+        1.1,
+        2.3,
+        -1.4
+      ],
+      "color": [
+        1,
+        0.78,
+        0.67
+      ],
+      "intensity": 4
+    }
+  ],
+  "post_process": {
+    "depth_of_field_enabled": true,
+    "bloom_enabled": true,
+    "bloom_threshold": 0.72,
+    "bloom_intensity": 0.15,
+    "vignette_intensity": 0.12
+  },
+  "color_grade": {
+    "exposure_ev": 0.14
+  },
+  "output": {
+    "width": 1440,
+    "height": 1800
+  }
+}

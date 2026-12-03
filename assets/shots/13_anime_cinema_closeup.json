@@ -1,0 +1,131 @@
+{
+  "format": "anime-photography-shot",
+  "version": 1,
+  "camera": {
+    "position": [
+      0.2,
+      1.64,
+      1.66
+    ],
+    "target": [
+      -0.03,
+      1.55,
+      0
+    ],
+    "focal_length_mm": 85,
+    "aperture_f_number": 3.2,
+    "focus_distance_m": 1.57,
+    "focus_locked": true,
+    "roll_degrees": -3
+  },
+  "character": {
+    "pose_index": 0,
+    "expression_index": 4,
+    "expression_weight": 0.72,
+    "look_at_camera": true,
+    "look_at_weight": 0.82,
+    "hairShadowStrength": 0.78,
+    "hairShadowOffset": 1.45,
+    "skinSssStrength": 0.65,
+    "eyeSpecularIntensity": 0.58,
+    "eyebrowThroughHair": 0.18,
+    "yawDegrees": -17,
+    "boneOffsets": {
+      "head": [
+        1,
+        6,
+        -7
+      ],
+      "chest": [
+        0,
+        3,
+        -2
+      ]
+    },
+    "wind_strength": 0.8,
+    "wind_phase_seconds": 1.2,
+    "expression_weights": [
+      0.1,
+      0,
+      0,
+      0.32,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "lights": [
+    {
+      "position": [
+        -1.9,
+        2.7,
+        1.25
+      ],
+      "color": [
+        1,
+        0.83,
+        0.72
+      ],
+      "intensity": 5.4
+    },
+    {
+      "position": [
+        1.8,
+        1.8,
+        1.5
+      ],
+      "color": [
+        0.76,
+        0.82,
+        1
+      ],
+      "intensity": 1.7
+    },
+    {
+      "position": [
+        1.2,
+        2,
+        -1.2
+      ],
+      "color": [
+        1,
+        0.69,
+        0.55
+      ],
+      "intensity": 5.8
+    }
+  ],
+  "post_process": {
+    "depth_of_field_enabled": true,
+    "bloom_enabled": true,
+    "bloom_threshold": 0.72,
+    "bloom_intensity": 0.15,
+    "vignette_intensity": 0.12,
+    "aoEnabled": true,
+    "aoIntensity": 0.58,
+    "aoRadiusMeters": 0.19
+  },
+  "color_grade": {
+    "exposure_ev": -0.19
+  },
+  "output": {
+    "width": 1440,
+    "height": 1800
+  },
+  "backdrop": {
+    "color": [
+      0.37,
+      0.3,
+      0.45
+    ],
+    "gradation": 1.9,
+    "practicals_enabled": true,
+    "practical_kelvin": 2900,
+    "practical_intensity": 5.5
+  }
+}

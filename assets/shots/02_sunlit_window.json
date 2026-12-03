@@ -1,0 +1,98 @@
+{
+  "format": "anime-photography-shot",
+  "version": 1,
+  "camera": {
+    "position": [
+      0.26,
+      1.39,
+      2.22
+    ],
+    "target": [
+      0.035,
+      1.28,
+      0
+    ],
+    "focal_length_mm": 60,
+    "aperture_f_number": 3.5,
+    "focus_distance_m": 2.15,
+    "focus_locked": true
+  },
+  "character": {
+    "pose_index": 1,
+    "expression_index": 4,
+    "expression_weight": 0.72,
+    "look_at_camera": true,
+    "look_at_weight": 0.82
+  },
+  "lights": [
+    {
+      "position": [
+        -1.4,
+        2.85,
+        2.1
+      ],
+      "color": [
+        1,
+        0.83,
+        0.59
+      ],
+      "intensity": 8
+    },
+    {
+      "position": [
+        2.2,
+        1.7,
+        1.7
+      ],
+      "color": [
+        0.75,
+        0.83,
+        1
+      ],
+      "intensity": 1.3
+    },
+    {
+      "position": [
+        0.6,
+        2,
+        -1
+      ],
+      "color": [
+        1,
+        0.77,
+        0.55
+      ],
+      "intensity": 3
+    }
+  ],
+  "post_process": {
+    "depth_of_field_enabled": true,
+    "bloom_enabled": true,
+    "bloom_threshold": 0.72,
+    "bloom_intensity": 0.1,
+    "vignette_intensity": 0.12
+  },
+  "color_grade": {
+    "saturation": 0.94,
+    "exposure_ev": 0.05
+  },
+  "output": {
+    "width": 1440,
+    "height": 1800
+  },
+  "backdrop": {
+    "color": [
+      0.64,
+      0.4,
+      0.22
+    ],
+    "pedestal_color": [
+      0.72,
+      0.56,
+      0.39
+    ],
+    "gobo_mode": 1,
+    "gobo_scale": 0.8333,
+    "gobo_softness": 0.42
+  }
+}
